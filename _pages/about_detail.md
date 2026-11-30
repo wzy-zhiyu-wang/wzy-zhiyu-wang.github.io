@@ -13,7 +13,7 @@ I am an ML Research Scientist at [Sapient Intelligence](https://www.sapient.inc/
 
 In 2026, I showcased Praxist at the [AI4 conference](https://ai4.io/) through live demonstrations and conversations with prospective customers and collaborators.
 
-From August to November 2026, I led a joint project between Sapient and [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) (with Prof. Liang Hong) that applies Praxist to the [Virtual Cell Challenge 2026](https://virtualcellchallenge.org/): zero-shot prediction of single-cell responses to CRISPRi gene knockdowns. Our team ranked **101st of 806 (top 12.5%)** on the blind test set and **123rd of 1,457 (top 8.4%)** on the final validation leaderboard.
+From August to November 2026, I led a joint project between Sapient and [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) (with Prof. Bingxin Zhou) that applies Praxist to the [Virtual Cell Challenge 2026](https://virtualcellchallenge.org/): zero-shot prediction of single-cell responses to CRISPRi gene knockdowns. Our team ranked **102nd of 807 (top 12.6%)** on the blind test set and **123rd of 1,458 (top 8.4%)** on the final validation leaderboard.
 
 From April to November 2026, I collaborated with [Prof. Jian Tang](https://jian-tang.com/) at [Mila](https://mila.quebec/en) on Bayesian optimization for auto-research systems, where a Gaussian process predicts which candidate solutions are worth expanding and Thompson sampling chooses the next experiment.
 
