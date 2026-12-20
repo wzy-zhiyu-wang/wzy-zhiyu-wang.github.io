@@ -18,14 +18,9 @@ profile:
     - AI for Biology & Health
     - Geometric Deep Learning
   actions:
-    - label: Download CV
-      url: /assets/pdf/Zhiyu_Wang_CV.pdf
-      type: primary
-      new_tab: true
-      icon: fa-solid fa-arrow-up-right-from-square
     - label: View publications
       url: /publications/
-      type: secondary
+      type: primary
     - label: Get in touch
       url: mailto:zw471@cantab.ac.uk
       type: secondary
