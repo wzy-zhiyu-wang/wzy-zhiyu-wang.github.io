@@ -19,8 +19,9 @@ profile:
     - Geometric Deep Learning
   actions:
     - label: View publications
-      url: /publications/
+      url: https://scholar.google.com/citations?user=gRGHW9wAAAAJ
       type: primary
+      new_tab: true
     - label: Get in touch
       url: mailto:zw471@cantab.ac.uk
       type: secondary
@@ -42,6 +43,6 @@ announcements:
 
 My work spans <span class="soft-highlight">agentic systems</span>, <span class="soft-highlight">large language models</span>, and <span class="soft-highlight">geometric machine learning</span>, with a particular interest in bringing these approaches together for <span class="soft-highlight">AI-driven biology and health research</span>.
 
-I am currently a Research Scientist at [Sapient Intelligence](https://www.sapient.inc/), where I focus on developing [Praxist](https://arxiv.org/abs/2608.25955), a general-purpose autonomous <span class="soft-highlight">AI-scientist</span> framework designed for long-running research tasks across domains. Praxist is open source on [GitHub](https://github.com/sapientinc/PRAXIST). I also led a joint project with [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) that applies Praxist to the [Virtual Cell Challenge 2026](https://virtualcellchallenge.org/), and collaborated with [Prof. Jian Tang](https://jian-tang.com/) at [Mila](https://mila.quebec/en) on [BayesianAgent](https://arxiv.org/abs/2612.12718), which uses Bayesian optimization to guide auto-research systems.
+I am currently a Research Scientist at [Sapient Intelligence](https://www.sapient.inc/), where I focus on [Praxist](https://arxiv.org/abs/2608.25955), an autonomous <span class="soft-highlight">AI-scientist</span> framework for long-running research tasks. I also lead an academic collaboration with [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/), and collaborate with [Prof. Jian Tang](https://jian-tang.com/) at [Mila](https://mila.quebec/en) on further agent projects.
 
-Before joining Sapient, I was a Master's student at Cambridge under the supervision of [Prof. Pietro Liò](https://www.cl.cam.ac.uk/~pl219/), where I focused on <span class="soft-highlight">AI for proteins</span>. I first-authored [PLASMA](https://arxiv.org/abs/2510.11752), an <span class="soft-highlight">ICLR 2026</span> paper on protein substructure alignment, and received the <span class="soft-highlight">Highly Commended M.Phil. Project Prize</span> for my Master's thesis on using hierarchical hypergraphs to add a secondary-structure level to protein representation learning.
+Before joining Sapient, I was a Master's student at Cambridge under the supervision of [Prof. Pietro Liò](https://www.cl.cam.ac.uk/~pl219/), where I focused on <span class="soft-highlight">AI for proteins</span>. I first-authored [PLASMA](https://arxiv.org/abs/2510.11752), an <span class="soft-highlight">ICLR 2026</span> paper on protein substructure alignment, and received the <span class="soft-highlight">Highly Commended M.Phil. Project Prize</span> for my [Master's thesis](https://arxiv.org/abs/2509.03885) on using hierarchical hypergraphs to add a secondary-structure level to protein representation learning.
